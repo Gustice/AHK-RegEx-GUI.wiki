@@ -1,4 +1,3 @@
-This is RegEx GUI
 You can use this tool to evaluate 'Regular Expressions' for Autohotkey before You implement them in your Code.
 
 1. Put the text you want to scan (‘Haystack string’) in this field (where this help is shown).
